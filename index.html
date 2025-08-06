@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+       
+        <header class="header">
+            <h1 class="header-title">Buy Any 3 and Save 30%</h1>
+        </header>
+
+        <main class="main">
+            
+            <!-- Left-->
+            <section class="products-section">
+                <div class="products-grid" id="productsGrid">
+                   
+                </div>
+            </section>
+
+            <!-- Right -->
+           <aside class="bundle-sidebar" id="bundleSidebar">
+    <div class="sidebar-header">
+        <h2 class="sidebar-title">Create a Bundle</h2>
+        <p class="discount-text">Add at least 3 products and Save 30%.</p>
+        
+        <!-- Progress tracker -->
+        <div class="progress-container">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="selected-products" id="selectedProducts">
+        <p class="empty-state">No items selected yet</p>
+    </div>
+
+    <!-- Price Total -->
+    <div class="bundle-summary" id="bundleSummary">
+        <div class="discount-line" id="discountLine" style="display:none;">
+            <span>Discount:</span>
+            <span id="discountAmount">-$0.00 (30%)</span>
+        </div>
+        <div class="subtotal">
+            <span>Subtotal:</span>
+            <span class="subtotal-amount" id="subtotalAmount">$0.00</span>
+        </div>
+    </div>
+
+    <!-- add to cart button -->
+    <button class="atc-button" id="atcButton" disabled>
+        Add Bundle to Cart
+    </button>
+</aside>
+
+
+        </main>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
